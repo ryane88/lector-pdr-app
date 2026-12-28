@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 440">
+<defs>
+<path id="pine" d="M0 0l-8 36 4-3-10 27 5-2-10 25h38L9 58l5 2L4 33l4 3Z"/>
+<g id="wood"><use href="#pine" x="0" y="25"/><use href="#pine" x="19"/><use href="#pine" x="34" y="18"/><use href="#pine" x="59" y="7"/></g>
+</defs>
+<circle cx="365" cy="164" r="114" fill="#e6ae64"/>
+<g fill="none" stroke="#385d54" stroke-width="3"><path d="M136 137q13-3 22 6 9-12 23-12M190 94q9-2 17 5 7-10 15-10M397 76q12-3 22 4 6-11 19-12"/></g>
+<path fill="#9eb7a7" d="M20 366L192 202l44 22 50-26 88 85 115-136 61 21v272H20Z"/>
+<path fill="#628d82" d="M0 431l126-123 35 7 90-100 92 96 72-21 135-94v244H0Z"/>
+<path fill="#2f645a" d="M55 440l118-55 30-79 48-11 33-62 31 5 19 41 63 22 39 41 114-52v150Z"/>
+<path fill="#244941" d="M224 304v-88h-8l23-46 23 46h-9v22h30v-80h-9l24-49 26 49h-9v67h20v-24l15-30 17 30v82l-44-11-29-12-33 10Z"/>
+<path fill="#ecd39a" d="M236 228h6v17h-6zm59-53h6v19h-6zm52 41h6v17h-6zm-59 48v-15a9 9 0 0 1 18 0v15z"/>
+<path fill="#bf6139" d="M298 112V79l51 12-49 9v12z"/>
+<path fill="#e2c694" d="M296 263q-112 46-6 73t-62 104h99q122-69-14-108t-12-69z"/>
+<g fill="#163f38"><use href="#wood" x="30" y="362"/><use href="#wood" x="96" y="333"/><use href="#wood" transform="translate(454 269) scale(2.1)"/><use href="#wood" x="373" y="351"/><path d="M0 440l146-54 74 54zm340 0 210-87v87z"/></g></svg>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#19493f" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./192.png" />
+    <title>Lector PDR · Biblioteca</title>
+    <script type="module" crossorigin src="./assets/index-l6M5vZR9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B3B5k8MR.css">
+  </head>
+  <body>
+    <header>
+      <button id="home" class="brand">
+        <img src="./icon.svg" width="36" height="36" alt="" />Lector PDR
+      </button>
+      <div class="tools">
+        <button id="install" hidden>Instalar</button
+        ><button id="size" title="Tamaño de texto" aria-label="Tamaño de texto">
+          Aa</button
+        ><button id="dark" aria-label="Modo oscuro">☾</button>
+      </div>
+    </header>
+    <main>
+      <section id="shelf">
+        <div class="hero">
+          <div>
+            <small>LECTURAS INTERACTIVAS　 /　 ESPAÑOL B2</small>
+            <h1>Tu biblioteca</h1>
+            <p>
+              Elige un camino y practica español con cada decisión. Tus libros y
+              tu progreso se guardan en este dispositivo.
+            </p>
+            <div class="tools">
+              <button class="primary" id="import">＋ Importar libro</button
+              ><button id="folder">Abrir carpeta</button>
+            </div>
+            <input
+              hidden
+              id="files"
+              type="file"
+              multiple
+              accept=".epub,.zip,.html,.htm,.xhtml"
+            /><input
+              hidden
+              id="directory"
+              type="file"
+              webkitdirectory
+              multiple
+            />
+            <p class="muted">ZIP de XHTML · EPUB sin DRM · HTML local</p>
+          </div>
+          <div id="art" aria-hidden="true"></div>
+        </div>
+        <h2>Mis libros</h2>
+        <div id="library"></div>
+        <details>
+          <summary>Cómo leer sin conexión</summary>
+          <p>
+            Importa una copia personal autorizada. Para Proyecto Aon, usa el ZIP
+            completo desde tu dispositivo. No se descarga ningún libro desde
+            esta aplicación. Consulta la
+            <a
+              href="https://www.projectaon.org/en/Main/License"
+              target="_blank"
+              rel="noopener noreferrer"
+              >licencia de Proyecto Aon</a
+            >. No compartas sus archivos.
+          </p>
+          <p>
+            En Chrome, elige Instalar en el menú. En Safari, usa Compartir y
+            Agregar a inicio o Añadir al Dock. Espera la confirmación de uso sin
+            conexión. Al borrar los datos del navegador se pierden los libros y
+            el progreso. Conserva los originales.
+          </p>
+        </details>
+        <p id="offline" class="muted"></p>
+      </section>
+      <section hidden id="reader">
+        <nav>
+          <button id="back">← Volver</button><button id="toc">Índice</button
+          ><button id="start">Inicio</button
+          ><select id="pages" aria-label="Ir a la sección"></select>
+        </nav>
+        <div class="meta">
+          <span id="title"></span><span id="progress"></span>
+        </div>
+        <article id="page"></article>
+        <div class="foot">
+          <button id="first" class="primary">Comenzar · 1 →</button
+          ><button id="shelfBtn">Biblioteca</button>
+        </div>
+      </section>
+    </main>
+    <dialog id="quiz" aria-labelledby="quizTitle">
+      <form method="dialog">
+        <button class="close" aria-label="Cancelar">×</button>
+      </form>
+      <small id="topic"></small>
+      <h2 id="quizTitle">Antes de continuar</h2>
+      <blockquote id="context"></blockquote>
+      <p id="question"></p>
+      <div id="answers"></div>
+      <div id="feedback" role="status"></div>
+      <button class="primary" id="next" disabled>Continuar →</button>
+    </dialog>
+    <div id="notice" role="alert" hidden></div>
+  </body>
+</html>
