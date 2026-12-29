@@ -8,20 +8,73 @@
     <link rel="icon" href="./icon.svg" />
     <link rel="apple-touch-icon" href="./192.png" />
     <title>Lector PDR · Biblioteca</title>
-    <script type="module" crossorigin src="./assets/index-B59OQvs4.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DQOvCEi5.css">
+    <script type="module" crossorigin src="./assets/index-sSma8zHK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-es2Nk_i0.css">
   </head>
   <body>
     <header>
       <button id="home" class="brand">
         <img src="./icon.svg" width="36" height="36" alt="" />Lector PDR
       </button>
-      <div class="tools">
-        <button id="install" hidden>Instalar</button
-        ><button id="size" title="Tamaño de texto" aria-label="Tamaño de texto">
-          Aa</button
-        ><button id="dark" aria-label="Modo oscuro">☾</button>
-      </div>
+      <button hidden id="back">← Volver</button>
+      <details id="readerMenu">
+        <summary>Menú</summary>
+        <div class="menu-body">
+          <div id="bookTools" hidden>
+            <nav aria-label="Navegación del libro">
+              <button id="toc">Índice</button><button id="start">Inicio</button
+              ><button id="shelfBtn">Biblioteca</button
+              ><select id="pages" aria-label="Ir a la sección"></select>
+            </nav>
+            <div class="meta">
+              <span id="title"></span><span id="progress"></span>
+            </div>
+            <details id="transfer">
+              <summary>Transferir partida</summary>
+              <p>
+                Incluye la ficha, la lectura, los combates, las preguntas
+                vinculadas y el historial de este libro. En el otro dispositivo,
+                abre el mismo EPUB o ZIP e importa la partida.
+              </p>
+              <div class="pack">
+                <button id="exportGame">Exportar partida</button>
+                <button id="importGame">Importar partida</button>
+                <input
+                  hidden
+                  id="partidaFile"
+                  type="file"
+                  accept=".json,application/json"
+                />
+              </div>
+            </details>
+            <small>Preguntas del libro</small>
+            <div class="pack">
+              <input
+                hidden
+                id="packFile"
+                type="file"
+                accept=".json,application/json"
+              />
+              <button id="packImport">Importar .quiz.json</button>
+              <span id="packStatus" role="status"></span>
+              <button id="packRemove" hidden>Desvincular</button>
+            </div>
+          </div>
+          <div class="appearance">
+            Lectura
+            <div class="tools">
+              <button id="install" hidden>Instalar</button
+              ><button
+                id="size"
+                title="Tamaño de texto"
+                aria-label="Tamaño de texto"
+              >
+                Aa</button
+              ><button id="dark" aria-label="Modo oscuro">☾</button>
+            </div>
+          </div>
+        </div>
+      </details>
     </header>
     <main>
       <section id="shelf">
@@ -79,50 +132,12 @@
         <p id="offline" class="muted"></p>
       </section>
       <section hidden id="reader">
-        <nav>
-          <button id="back">← Volver</button><button id="toc">Índice</button
-          ><button id="start">Inicio</button
-          ><select id="pages" aria-label="Ir a la sección"></select>
-        </nav>
-        <div class="meta">
-          <span id="title"></span><span id="progress"></span>
-        </div>
-        <details id="transfer">
-          <summary>Transferir partida</summary>
-          <p>
-            Incluye la ficha, la lectura, los combates, las preguntas vinculadas
-            y el historial de este libro. En el otro dispositivo, abre el mismo
-            EPUB o ZIP e importa la partida.
-          </p>
-          <div class="pack">
-            <button id="exportGame">Exportar partida</button>
-            <button id="importGame">Importar partida</button>
-            <input
-              hidden
-              id="partidaFile"
-              type="file"
-              accept=".json,application/json"
-            />
-          </div>
-        </details>
         <dialog id="transferBusy">Importando partida…</dialog>
-        <div class="pack">
-          <input
-            hidden
-            id="packFile"
-            type="file"
-            accept=".json,application/json"
-          />
-          <button id="packImport">Importar .quiz.json</button>
-          <span id="packStatus" role="status"></span>
-          <button id="packRemove" hidden>Desvincular</button>
-        </div>
         <button id="fightToggle">⚔ Combate</button>
         <dialog id="arena" aria-label="Combate"></dialog>
         <article id="page"></article>
         <div class="foot">
-          <button id="first" class="primary">Comenzar · 1 →</button
-          ><button id="shelfBtn">Biblioteca</button>
+          <button id="first" class="primary">Comenzar · 1 →</button>
         </div>
       </section>
     </main>
@@ -130,9 +145,8 @@
       <form method="dialog">
         <button class="close" aria-label="Cancelar">×</button>
       </form>
-      <small id="topic"></small>
       <h2 id="quizTitle">Antes de continuar</h2>
-      <blockquote id="context"></blockquote>
+      <small id="topic"></small>
       <p id="question"></p>
       <div id="answers"></div>
       <div id="feedback" role="status"></div>
