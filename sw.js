@@ -1,7 +1,7 @@
 
 const prefix='lector-pdr:'+self.registration.scope+':'
-const cache=prefix+'f1d41ab5dd7ff7c6'
-const urls=["./","192.png","512.png","icon.svg","index.html","manifest.webmanifest","vista.svg","assets/index-C-fJPFtX.css","assets/index-CWa32bmf.js"].map(f=>new URL(f,self.registration.scope).href)
+const cache=prefix+'aae4a67998f76219'
+const urls=["./","192.png","512.png","icon.svg","index.html","manifest.webmanifest","vista.svg","assets/index-Bs7xITl8.css","assets/index-CSYWDZvm.js"].map(f=>new URL(f,self.registration.scope).href)
 self.addEventListener('install',event=>event.waitUntil(caches.open(cache).then(c=>c.addAll(urls)).then(()=>self.skipWaiting())))
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==cache)await caches.delete(k)
