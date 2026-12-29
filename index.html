@@ -8,8 +8,8 @@
     <link rel="icon" href="./icon.svg" />
     <link rel="apple-touch-icon" href="./192.png" />
     <title>Lector PDR · Biblioteca</title>
-    <script type="module" crossorigin src="./assets/index-CSYWDZvm.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bs7xITl8.css">
+    <script type="module" crossorigin src="./assets/index-B59OQvs4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DQOvCEi5.css">
   </head>
   <body>
     <header>
@@ -87,6 +87,25 @@
         <div class="meta">
           <span id="title"></span><span id="progress"></span>
         </div>
+        <details id="transfer">
+          <summary>Transferir partida</summary>
+          <p>
+            Incluye la ficha, la lectura, los combates, las preguntas vinculadas
+            y el historial de este libro. En el otro dispositivo, abre el mismo
+            EPUB o ZIP e importa la partida.
+          </p>
+          <div class="pack">
+            <button id="exportGame">Exportar partida</button>
+            <button id="importGame">Importar partida</button>
+            <input
+              hidden
+              id="partidaFile"
+              type="file"
+              accept=".json,application/json"
+            />
+          </div>
+        </details>
+        <dialog id="transferBusy">Importando partida…</dialog>
         <div class="pack">
           <input
             hidden
